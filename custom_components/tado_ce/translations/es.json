@@ -2127,7 +2127,7 @@
       "homekit_timeout": "Se ha agotado el tiempo de espera del emparejamiento. El Bridge no ha respondido a tiempo.",
       "homekit_pairing_failed": "El emparejamiento ha fallado. Inténtalo de nuevo.",
       "svc_active_sensor_clear": "Smart Valve Control está activado para esta zona y necesita el sensor de temperatura externo. Primero pon el Modo de Smart Valve Control en «Apagado» y después quita el sensor.",
-      "homekit_max_tries": "Demasiados intentos fallidos. El Bridge está bloqueado temporalmente. Espera unos minutos o reinicia el Bridge y vuelve a intentarlo.",
+      "homekit_max_tries": "Demasiados intentos fallidos. El Bridge está bloqueado temporalmente. Espera unos minutos o mantén pulsado el botón de reset del Bridge hasta que el LED parpadee y vuelve a intentarlo.",
       "homekit_busy": "El Bridge está ocupado. Es posible que haya otro emparejamiento en curso. Inténtalo de nuevo dentro de un momento.",
       "homekit_no_zeroconf": "El emparejamiento con HomeKit requiere el servicio zeroconf de Home Assistant, que no se está ejecutando en este servidor. Añade `default_config:` (o `zeroconf:`) a tu archivo configuration.yaml y reinicia Home Assistant; a continuación, vuelve a intentarlo.",
       "homekit_pin_format": "Eso no parece un código de configuración de HomeKit. Introduce el código de 8 dígitos con el formato 123-45-678 (no el código de autenticación de 4 dígitos) que aparece en tu Bridge o en la aplicación de Tado.",
